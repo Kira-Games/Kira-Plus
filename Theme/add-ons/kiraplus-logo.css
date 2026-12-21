@@ -12,3 +12,13 @@
     aspect-ratio: var(--nf-wordmark-ratio);
     background: var(--nf-wordmark) center / contain no-repeat;
 }
+
+.MuiAppBar-root :is(.MuiStack-root, .dashboard-appBar) > .MuiButton-root:has(.MuiButton-startIcon > img)::after,
+.MuiDrawer-paper > .MuiBox-root > .MuiList-root:first-child > li:first-child > a::after {
+    content: "KIRA+";
+    margin-left: 0.5rem;
+    color: var(--nf-red);
+    font: 400 2.25rem/1 var(--nf-font-brand);
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+}

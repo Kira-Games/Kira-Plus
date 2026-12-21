@@ -5095,7 +5095,7 @@ body:has(.userPreferencesPage:not(.hide)) {
     top: calc(-1 * var(--nf-m-top, var(--nf-appbar)));
     display: flex;
     padding-block: calc(var(--nf-m-top, var(--nf-appbar)) + 1rem) !important; /* core: .padded-bottom-page */
-    background: radial-gradient(70rem 40rem at 50% -10%, rgb(255 149 0 / 0.16), transparent 70%), #000;
+    background: radial-gradient(70rem 40rem at 50% -10%, rgb(255 149 0 / 0.16), transparent 70%), linear-gradient(rgb(0 0 0 / 0.55), rgb(0 0 0 / 0.55)), url("assets/login-bg.webp") center / cover no-repeat, #000;
 }
 
 #loginPage > div {

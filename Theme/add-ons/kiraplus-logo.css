@@ -1,0 +1,14 @@
+/*! KIRAPLUS add-on: logo (load after KIRAPLUS.css). Modified 2026-12-21 from Netflin by ahza-code, GPL-2.0 */
+
+:root {
+    --nf-wordmark: url("../assets/Kira.svg");
+    --nf-wordmark-ratio: 1;
+}
+
+.MuiAppBar-root :is(.MuiStack-root, .dashboard-appBar) > .MuiButton-root:has(.MuiButton-startIcon > img)::before,
+.MuiDrawer-paper > .MuiBox-root > .MuiList-root:first-child > li:first-child > a::before {
+    content: "";
+    height: 2rem;
+    aspect-ratio: var(--nf-wordmark-ratio);
+    background: var(--nf-wordmark) center / contain no-repeat;
+}
